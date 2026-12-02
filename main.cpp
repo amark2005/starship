@@ -1,13 +1,8 @@
-#include <print>
 #include "Include/event.hpp"
+#include <print>
 
+int main() {
 
-int main(){
-
-
-
-    //mainloop
-    Event::mainloop();
-        
-    
+  // mainloop
+  Event::mainloop();
 }

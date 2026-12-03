@@ -1,5 +1,5 @@
 #pragma once
-
+#include "config.hpp"
 #include <atomic>
 #include <cstdint>
 #include <print>
@@ -10,8 +10,9 @@ class Event {
 public:
   static inline std::atomic<uint32_t> EVENTSTATE = FLAGS::Active_run;
   static constexpr void mainloop() {
+    Cnf moni;
     int i = 0;
-    while (EVENTSTATE == FLAGS::Active_run) {
-    }
+    // while (EVENTSTATE == FLAGS::Active_run) {
+    // }
   }
 };

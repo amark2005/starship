@@ -1,3 +1,7 @@
 [Base]
-Name = "SLR-12"
-Roll = 7178260103
+Name = "StarShip"
+Height = 121
+Diameter = 9
+Mass_liftoff_Ton=5000
+Liftoff_thrust=74.4
+
